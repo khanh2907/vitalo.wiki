@@ -37,7 +37,15 @@ cd vitalo
 bundle install
 rails s
 ```
-
 You should be able to see the application up and running at [http://localhost:3000](http://localhost:3000).
+
+## Testing the application
+There unit and integration tests that can be found in the `./spec` directory.
+
+```
+rspec
+rspec ./spec/features/users/sign_in.spec # to test a specific file
+rspec ./spec/features/users/sign_in.spec:15 # to test a specific test case
+```
 
 That's all folks!
